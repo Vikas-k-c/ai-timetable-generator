@@ -1,0 +1,19 @@
+.timetable-edit-bar{display:flex;align-items:end;gap:10px;flex-wrap:wrap;padding:14px 16px;border:1px solid #dcd5ff;border-radius:12px;background:#faf9ff}
+.timetable-edit-bar>strong{margin-right:auto}
+.timetable-edit-bar label{display:grid;gap:5px;font-size:12px;font-weight:700}
+.timetable-page .secondary{background:#eef0f5;color:#34415a}
+.timetable-page .session-edit{justify-self:start;margin-top:4px;padding:5px 8px;background:#fff;color:#5143a0;border:1px solid #ddd7fb;font-size:10px}
+.timetable-config select[multiple]{min-height:96px;min-width:250px}
+.timetable-page{width:100%;min-width:0;grid-template-columns:minmax(0,1fr)}
+.timetable-heading>*{min-width:0}
+.timetable-heading select{width:min(555px,100%);max-width:100%}
+.section-timetable-overview,.section-timetable-card,.timetable-grid-wrap{min-width:0;max-width:100%}
+.section-timetable-card h2{overflow-wrap:anywhere}
+.timetable-page select,.timetable-page input:not([type=checkbox]){width:100%;min-width:0;max-width:100%}
+@media(max-width:1100px){
+  .timetable-heading,.timetable-result-bar{align-items:stretch;flex-direction:column}
+  .timetable-heading>label{width:100%}
+  .timetable-actions{align-items:stretch}
+  .timetable-actions>*{flex:1 1 140px;min-width:0}
+  .timetable-actions label{min-width:0}
+}
